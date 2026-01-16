@@ -1,0 +1,981 @@
+<head>
+  <meta http-equiv="Content-type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      background: #f6f8fa;
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .form-container {
+      background-image: url("https://fujifilm.com/in/themes/custom/fujifilm_com_g2/common/img/fujifilm_corporate_logo.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      position: relative;
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 32px 28px 24px 28px;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Add an overlay to ensure form content is readable */
+    .form-container::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 12px;
+      z-index: 0;
+    }
+
+    /* Ensure form content stays above the overlay */
+    .form-container > * {
+      position: relative;
+      z-index: 1;
+    }
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 24px;
+      color: #2d3a4b;
+      font-weight: 600;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #2d3a4b;
+      font-size: 15px;
+      font-weight: 500;
+    }
+    input[type="text"],
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 18px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-size: 15px;
+      background: #f9fafb;
+      transition: border 0.2s;
+    }
+    input[type="text"]:focus,
+    select:focus {
+      border-color: #2563eb;
+      outline: none;
+      background: #fff;
+    }
+    input[type="submit"] {
+      width: 100%;
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      padding: 12px 0;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-top: 8px;
+    }
+    input[type="submit"]:hover {
+      background: #1e40af;
+    }
+    .hidden {
+      display: none;
+    }
+
+    #lead_source,
+    label[for="lead_source"],
+    #00NIS000003wctD,
+    label[for="00NIS000003wctD"],
+    #workshopFields,
+    #00NIS000003wcrS,
+    #00NIS000003wcrB,
+    #00Nfw000000GRyj,
+    #00NIS000003wcrT,
+    #00NIS000003wcrU,
+    #00NIS000003wcom,
+    label[for="00NIS000003wcom"],
+    #00NIS000003wcrG,
+    label[for="00NIS000003wcrG"],
+    #00NIS000005zQbD,
+    label[for="00NIS000005zQbD"],
+    #00NIS000003wcrH,
+    label[for="00NIS000003wcrH"] {
+      display: none;
+    }
+
+    /* Style for other fields when they become visible */
+    #00NIS000003wcrG:not([style*="display: none"]),
+    #00NIS000005zQbD:not([style*="display: none"]),
+    #00NIS000003wcrH:not([style*="display: none"]) {
+      margin-bottom: 18px;
+    }
+
+    @media screen and (max-width: 750px) {
+      .form-container {
+        margin: 0 auto !important;
+        max-width: 70vw !important;
+      }
+    }
+
+    @media screen and (max-width: 500px) {
+      .form-container {
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Fujifilm India Registration Form</h2>
+    <img src="" />
+    <form
+      action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00DIS000002CiMl"
+      method="POST"
+    >
+      <input type="hidden" name="oid" value="00DIS000002CiMl" />
+      <input type="hidden" name="retURL" value="https://fujifilmxindia.com" />
+
+      <label for="00NIS000003wcrF">Name</label>
+      <input
+        id="00NIS000003wcrF"
+        maxlength="50"
+        name="00NIS000003wcrF"
+        size="20"
+        type="text"
+        required
+      />
+
+      <label for="email">Email</label>
+      <input id="email" maxlength="80" name="email" size="20" type="text" required/>
+
+      <label for="mobile">Mobile</label>
+      <input
+        id="mobile"
+        maxlength="10"
+        minlength="10"
+        name="mobile"
+        size="20"
+        type="text"
+        pattern="[0-9]{10}"
+        title="Please enter exactly 10 digits"
+        required
+        oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10)"
+      />
+
+      <label for="company">Company</label>
+      <input id="company" maxlength="40" name="company" size="20" type="text" required/>
+
+      <select
+        id="00NIS000003wcom"
+        name="00NIS000003wcom"
+        title="Region"
+        required
+        class="hidden"
+      >
+        <option value="">--None--</option>
+        <option value="East">East</option>
+        <option value="North">North</option>
+        <option value="South">South</option>
+        <option value="West">West</option>
+      </select>
+
+      State<select
+        id="00NIS000003wctF"
+        name="00NIS000003wctF"
+        title="State"
+        required
+      >
+        <option value="">--None--</option>
+        <option value="Andhra Pradesh">Andhra Pradesh</option>
+        <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+        <option value="Assam">Assam</option>
+        <option value="Bihar">Bihar</option>
+        <option value="Chhattisgarh">Chhattisgarh</option>
+        <option value="Goa">Goa</option>
+        <option value="Gujarat">Gujarat</option>
+        <option value="Haryana">Haryana</option>
+        <option value="Himachal Pradesh">Himachal Pradesh</option>
+        <option value="Jharkhand">Jharkhand</option>
+        <option value="Karnataka">Karnataka</option>
+        <option value="Kerala">Kerala</option>
+        <option value="Madhya Pradesh">Madhya Pradesh</option>
+        <option value="Maharashtra">Maharashtra</option>
+        <option value="Manipur">Manipur</option>
+        <option value="Meghalaya">Meghalaya</option>
+        <option value="Mizoram">Mizoram</option>
+        <option value="Nagaland">Nagaland</option>
+        <option value="Odisha">Odisha</option>
+        <option value="Punjab">Punjab</option>
+        <option value="Rajasthan">Rajasthan</option>
+        <option value="Sikkim">Sikkim</option>
+        <option value="Tamil Nadu">Tamil Nadu</option>
+        <option value="Telangana">Telangana</option>
+        <option value="Tripura">Tripura</option>
+        <option value="Uttar Pradesh">Uttar Pradesh</option>
+        <option value="Uttarakhand">Uttarakhand</option>
+        <option value="West Bengal">West Bengal</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Chandigarh">Chandigarh</option>
+        <option value="Pondicherry">Pondicherry</option></select
+      ><br />
+
+      City<select
+        id="00NIS000003wctB"
+        name="00NIS000003wctB"
+        title="City"
+        required
+      >
+        <option value="">--None--</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Kolkata">Kolkata</option>
+        <option value="Jalgaon">Jalgaon</option>
+        <option value="Rohtak">Rohtak</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Udaipur">Udaipur</option>
+        <option value="Sangli">Sangli</option>
+        <option value="Nagpur">Nagpur</option>
+        <option value="Rudrapur">Rudrapur</option>
+        <option value="Aizawl">Aizawl</option>
+        <option value="Thiruvananthapuram">Thiruvananthapuram</option>
+        <option value="Trivandrum">Trivandrum</option>
+        <option value="Gurugram">Gurugram</option>
+        <option value="Berhampur">Berhampur</option>
+        <option value="Ranchi">Ranchi</option>
+        <option value="Jaipur">Jaipur</option>
+        <option value="Indore">Indore</option>
+        <option value="Kanpur">Kanpur</option>
+        <option value="Bangalore">Bangalore</option>
+        <option value="Patna">Patna</option>
+        <option value="Rajkot">Rajkot</option>
+        <option value="Panaji">Panaji</option>
+        <option value="Goa">Goa</option>
+        <option value="Calicut">Calicut</option>
+        <option value="Chandigarh">Chandigarh</option>
+        <option value="Dehradun">Dehradun</option>
+        <option value="Coimbatore">Coimbatore</option>
+        <option value="Cochin">Cochin</option>
+        <option value="Pune">Pune</option>
+        <option value="Hospet">Hospet</option>
+        <option value="Vadodara">Vadodara</option>
+        <option value="Kota">Kota</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Haldwani">Haldwani</option>
+        <option value="Noida">Noida</option>
+        <option value="Vishakhapatnam">Vishakhapatnam</option>
+        <option value="Meerut">Meerut</option>
+        <option value="Ahmedabad">Ahmedabad</option>
+        <option value="Ludhiana">Ludhiana</option>
+        <option value="Amritsar">Amritsar</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="Surat">Surat</option>
+        <option value="Patiala">Patiala</option>
+        <option value="Guwahati">Guwahati</option>
+        <option value="Udupi">Udupi</option>
+        <option value="Jabalpur">Jabalpur</option>
+        <option value="Kolhapur">Kolhapur</option>
+        <option value="Kozhikode">Kozhikode</option>
+        <option value="Lucknow">Lucknow</option>
+        <option value="Prayagraj">Prayagraj</option>
+        <option value="Mangalore">Mangalore</option>
+        <option value="Tuticorin">Tuticorin</option>
+        <option value="Vijayawada">Vijayawada</option>
+        <option value="Kottayam">Kottayam</option>
+        <option value="Bhubaneswar">Bhubaneswar</option>
+        <option value="Sagar">Sagar</option>
+        <option value="Mysore">Mysore</option>
+        <option value="Thrissur">Thrissur</option>
+        <option value="Bhopal">Bhopal</option>
+        <option value="Gorakhpur">Gorakhpur</option>
+        <option value="Bikaner">Bikaner</option>
+        <option value="Valsad">Valsad</option>
+        <option value="Siliguri">Siliguri</option>
+        <option value="Belgaum">Belgaum</option>
+        <option value="Bellary">Bellary</option>
+        <option value="Jodhpur">Jodhpur</option>
+        <option value="Raipur">Raipur</option>
+        <option value="Ghaziabad">Ghaziabad</option>
+        <option value="Thodupuzha">Thodupuzha</option>
+        <option value="Secunderabad">Secunderabad</option>
+        <option value="Aurangabad">Aurangabad</option>
+        <option value="Kannur">Kannur</option>
+        <option value="Shivamogga">Shivamogga</option>
+        <option value="Kollam">Kollam</option>
+        <option value="Jamshedpur">Jamshedpur</option>
+        <option value="Agra">Agra</option>
+        <option value="Solapur">Solapur</option>
+        <option value="Salem">Salem</option>
+        <option value="Asansol">Asansol</option>
+        <option value="Durgapur">Durgapur</option>
+        <option value="Deoghar">Deoghar</option>
+        <option value="Gokak">Gokak</option>
+        <option value="Hardoi">Hardoi</option>
+        <option value="Kakinada">Kakinada</option>
+        <option value="Durg-Bhilai Nagar">Durg-Bhilai Nagar</option>
+        <option value="Himatnagar">Himatnagar</option>
+        <option value="Palanpur">Palanpur</option>
+        <option value="Tumkur">Tumkur</option>
+        <option value="Bilaspur">Bilaspur</option>
+        <option value="Bareilly">Bareilly</option>
+        <option value="Faizabad">Faizabad</option>
+        <option value="Dhanbad">Dhanbad</option>
+        <option value="Dumka">Dumka</option>
+        <option value="Parbhani">Parbhani</option>
+        <option value="Hubli">Hubli</option>
+        <option value="Muzaffarpur">Muzaffarpur</option>
+        <option value="Chhatarpur">Chhatarpur</option>
+        <option value="Amravati">Amravati</option>
+        <option value="Bokaro Steel City">Bokaro Steel City</option>
+        <option value="Trichy">Trichy</option>
+        <option value="Nashik">Nashik</option>
+        <option value="Belagaavi">Belagaavi</option>
+        <option value="Davangere">Davangere</option>
+        <option value="Chandrapur">Chandrapur</option>
+        <option value="Ahmednagar">Ahmednagar</option>
+        <option value="Ballary">Ballary</option>
+        <option value="Ernakulam">Ernakulam</option>
+        <option value="Jalandhar">Jalandhar</option>
+        <option value="Varanasi">Varanasi</option>
+        <option value="New Delhi">New Delhi</option>
+        <option value="Khammam">Khammam</option>
+        <option value="Dipurayapet">Dipurayapet</option>
+        <option value="Hoogly">Hoogly</option>
+        <option value="Alapphuzha">Alapphuzha</option>
+        <option value="Warangal">Warangal</option>
+        <option value="Aluva">Aluva</option>
+        <option value="Kishorganj">Kishorganj</option>
+        <option value="Bardez">Bardez</option></select
+      ><br />
+
+      Profession<select
+        id="00NIS000003wcon"
+        name="00NIS000003wcon"
+        title="Title"
+	required
+      >
+        <option value="">--None--</option>
+        <option value="Photographer">Photographer</option>
+        <option value="Videographer">Videographer</option>
+        <option value="Both">Both</option></select
+      ><br />
+
+      Genre<select id="00NIS000003wcoh" name="00NIS000003wcoh" title="Genre" required>
+        <option value="">--None--</option>
+        <option value="Wedding Videos">Wedding Videos</option>
+        <option value="Product Shoot">Product Shoot</option>
+        <option value="Wedding Still">Wedding Still</option>
+        <option value="V-Logging">V-Logging</option>
+        <option value="Amateur">Amateur</option>
+        <option value="Documentary">Documentary</option>
+        <option value="Wedding Still / Video Both">
+          Wedding Still / Video Both
+        </option>
+        <option value="Nature / Landscape">Nature / Landscape</option>
+        <option value="Fashion">Fashion</option>
+        <option value="Street">Street</option>
+        <option value="Wild Life">Wild Life</option>
+        <option value="Commercial/Editorial">Commercial/Editorial</option>
+        <option value="Media">Media</option>
+        <option value="Cinematographer">Cinematographer</option>
+      ><br />
+
+      <input
+        id="00NIS000003wcrH"
+        maxlength="25"
+        name="00NIS000003wcrH"
+        size="20"
+        type="text"
+        placeholder="Other Genre"
+      />
+
+      Camera Brand<select
+        id="00NIS000003wcoe"
+        name="00NIS000003wcoe"
+        title="Camera Brand"
+	required
+      >
+        <option value="">--None--</option>
+        <option value="Fujifilm">Fujifilm</option>
+        <option value="Sony">Sony</option>
+        <option value="Panasonic">Panasonic</option>
+        <option value="Nikon">Nikon</option>
+        <option value="Canon">Canon</option>
+        <option value="Phone">Phone</option>
+        <option value="Red">Red</option>
+        <option value="Arri">Arri</option>
+        <option value="Blackmagic">Blackmagic</option>
+        <option value="Others">Others</option></select
+      ><br />
+
+      <input
+        id="00NIS000003wcrG"
+        maxlength="30"
+        name="00NIS000003wcrG"
+        size="20"
+        type="text"
+        placeholder="Other Camera/Phone Brand"
+      />
+
+      Camera Model<select
+        id="00NIS000003wctA"
+        name="00NIS000003wctA"
+        title="Camera Model"
+	required
+      >
+        <option value="">--None--</option>
+        <option value="D6">D6</option>
+        <option value="Z9">Z9</option>
+        <option value="D850">D850</option>
+        <option value="Z5">Z5</option>
+        <option value="Z6 II">Z6 II</option>
+        <option value="Z6">Z6</option>
+        <option value="Z7 II">Z7 II</option>
+        <option value="Z8">Z8</option>
+        <option value="Z7">Z7</option>
+        <option value="D780">D780</option>
+        <option value="D750">D750</option>
+        <option value="D500">D500</option>
+        <option value="Z 50">Z 50</option>
+        <option value="Z 30">Z 30</option>
+        <option value="D7500">D7500</option>
+        <option value="ZFC">ZFC</option>
+        <option value="D5600">D5600</option>
+        <option value="D3500">D3500</option>
+        <option value="A9M2">A9M2</option>
+        <option value="A1">A1</option>
+        <option value="A9">A9</option>
+        <option value="A7RM4">A7RM4</option>
+        <option value="A7RM5">A7RM5</option>
+        <option value="A7IV">A7IV</option>
+        <option value="A7M3">A7M3</option>
+        <option value="A7M3K">A7M3K</option>
+        <option value="A7RM3">A7RM3</option>
+        <option value="A7C">A7C</option>
+        <option value="A7SM3">A7SM3</option>
+        <option value="A7SM2">A7SM2</option>
+        <option value="A7S">A7S</option>
+        <option value="A7RM2">A7RM2</option>
+        <option value="A7M2K">A7M2K</option>
+        <option value="A99M2">A99M2</option>
+        <option value="A6300M">A6300M</option>
+        <option value="A6300L">A6300L</option>
+        <option value="A6500">A6500</option>
+        <option value="ZV E10">ZV E10</option>
+        <option value="ZV-1">ZV-1</option>
+        <option value="A6500M">A6500M</option>
+        <option value="A6600">A6600</option>
+        <option value="A6400M">A6400M</option>
+        <option value="A6400L (VL KIT)">A6400L (VL KIT)</option>
+        <option value="A6400L">A6400L</option>
+        <option value="A6400">A6400</option>
+        <option value="A68K">A68K</option>
+        <option value="A6000L">A6000L</option>
+        <option value="A6000Y">A6000Y</option>
+        <option value="A6100">A6100</option>
+        <option value="1DXM3">1DXM3</option>
+        <option value="1DXM2">1DXM2</option>
+        <option value="5DM4">5DM4</option>
+        <option value="7DM2">7DM2</option>
+        <option value="6DM2">6DM2</option>
+        <option value="EOS R">EOS R</option>
+        <option value="EOS R3">EOS R3</option>
+        <option value="EOS R6">EOS R6</option>
+        <option value="EOS R6 II">EOS R6 II</option>
+        <option value="EOS R5">EOS R5</option>
+        <option value="EOS R7">EOS R7</option>
+        <option value="EOS R8">EOS R8</option>
+        <option value="EOS R5 with 512 GB Card">EOS R5 with 512 GB Card</option>
+        <option value="EOS RP">EOS RP</option>
+        <option value="EOS RP (STM)">EOS RP (STM)</option>
+        <option value="EOS RP (USM)">EOS RP (USM)</option>
+        <option value="80D">80D</option>
+        <option value="77D">77D</option>
+        <option value="EOS R50">EOS R50</option>
+        <option value="EOS R10">EOS R10</option>
+        <option value="90D">90D</option>
+        <option value="M6 II">M6 II</option>
+        <option value="M6 II STM V Kit">M6 II STM V Kit</option>
+        <option value="M50">M50</option>
+        <option value="M50 II">M50 II</option>
+        <option value="800D">800D</option>
+        <option value="850D">850D</option>
+        <option value="200D">200D</option>
+        <option value="200D II">200D II</option>
+        <option value="1300D">1300D</option>
+        <option value="1500D">1500D</option>
+        <option value="M200">M200</option>
+        <option value="3000D">3000D</option>
+        <option value="DC S5GW">DC S5GW</option>
+        <option value="DC S5KGW">DC S5KGW</option>
+        <option value="Lumix S1">Lumix S1</option>
+        <option value="Lumix S1 (24-105)">Lumix S1 (24-105)</option>
+        <option value="Lumix S1R">Lumix S1R</option>
+        <option value="Lumix S1R (24-105)">Lumix S1R (24-105)</option>
+        <option value="DC S1HGW">DC S1HGW</option>
+        <option value="DC G9LGW-K">DC G9LGW-K</option>
+        <option value="DC GH5LGA-K">DC GH5LGA-K</option>
+        <option value="DC-GH5GA">DC-GH5GA</option>
+        <option value="DC-GH6 L-Kit">DC-GH6 L-Kit</option>
+        <option value="DC-GH6">DC-GH6</option>
+        <option value="DC-GH5M2LGW">DC-GH5M2LGW</option>
+        <option value="DC-GH5M2GW">DC-GH5M2GW</option>
+        <option value="DC-GH5SGW">DC-GH5SGW</option>
+        <option value="DMC GH4GC">DMC GH4GC</option>
+        <option value="DMC GH4MGW">DMC GH4MGW</option>
+        <option value="DMC-GH4AGC">DMC-GH4AGC</option>
+        <option value="DC-G95H">DC-G95H</option>
+        <option value="DC-G95M">DC-G95M</option>
+        <option value="DMC-FZ2500GA">DMC-FZ2500GA</option>
+        <option value="DC-G100V">DC-G100V</option>
+        <option value="DC-G9GW-K">DC-G9GW-K</option>
+        <option value="DMC-FZ1000GA">DMC-FZ1000GA</option>
+        <option value="DMC-FZ10002GW">DMC-FZ10002GW</option>
+        <option value="DMC-G7KGW-K">DMC-G7KGW-K</option>
+        <option value="DMC-G100KGW-K">DMC-G100KGW-K</option>
+        <option value="DMC-G85KGW-K">DMC-G85KGW-K</option>
+        <option value="DMC-G85MGW-K">DMC-G85MGW-K</option>
+        <option value="DMC-G85HGW-K">DMC-G85HGW-K</option>
+        <option value="X-T5">X-T5</option>
+        <option value="X-S20">X-S20</option>
+        <option value="GFX 100 II">GFX 100 II</option>
+        <option value="X100VI">X100VI</option>
+        <option value="GFX100S II Body">GFX100S II Body</option>
+        <option value="Xpro2">Xpro2</option>
+        <option value="Xpro3">Xpro3</option>
+        <option value="X-T4">X-T4</option>
+        <option value="X-T3">X-T3</option>
+
+        <option value="Others">Others</option></select
+      ><br />
+
+      <input
+        id="00NIS000005zQbD"
+        maxlength="255"
+        name="00NIS000005zQbD"
+        size="20"
+        type="text"
+        placeholder="Other Model"
+      />
+
+      <select id="lead_source" name="lead_source" class="hidden">
+        <option value="Online" selected>Online</option>
+      </select>
+
+      <select
+        id="00NIS000003wctD"
+        name="00NIS000003wctD"
+        title="Lead Medium"
+        class="hidden"
+      >
+        <option value="Website" selected>Website</option>
+      </select>
+
+      <!-- <input type="hidden" name="debug" value="1"></input>
+      <input type="hidden" name="debugEmail" value="arya@quadrafort.com"></input>
+-->
+      <div id="workshopFields" style="display: none">
+        Workshop Location<input
+          id="00NIS000003wcrS"
+          maxlength="255"
+          name="00NIS000003wcrS"
+          size="20"
+          type="text"
+          value="Mumbai"
+          readonly
+        /><br />
+
+        Evangelist Name<input
+          id="00NIS000003wcrB"
+          maxlength="255"
+          name="00NIS000003wcrB"
+          size="20"
+          type="text"
+          value="Evangelist Name Placeholder"
+          readonly
+        /><br />
+
+        RSO Name<input
+          id="00Nfw000000GRyj"
+          maxlength="255"
+          name="00Nfw000000GRyj"
+          size="20"
+          type="text"
+          value="RSO Name Placeholder"
+          readonly
+        /><br />
+
+        Workshop Mentor Name<input
+          id="00NIS000003wcrT"
+          maxlength="255"
+          name="00NIS000003wcrT"
+          size="20"
+          type="text"
+          value="Workshop Mentor Name Placeholder"
+          readonly
+        /><br />
+
+        Workshop Type<input
+          id="00NIS000003wcrU"
+          maxlength="255"
+          name="00NIS000003wcrU"
+          size="20"
+          type="text"
+          value="CISF 2026"
+          readonly
+        /><br />
+      </div>
+
+      <input
+        id="00NIS000003wcrQ"
+        name="00NIS000003wcrQ"
+        type="checkbox"
+        value="1"
+        checked
+        class="hidden"
+      />
+
+      <select
+        id="00NIS000005zQaU"
+        name="00NIS000005zQaU"
+        title="Lead Status"
+        class="hidden"
+      >
+        <option value="Open" selected>Open</option></select
+      ><br />
+      <input type="submit" name="submit" value="Submit" />
+    </form>
+  </div>
+  <script>
+    // Camera Model options based on brand
+    const cameraModelsByBrand = {
+      Fujifilm: [
+        "X-T5",
+        "X-S20",
+        "GFX 100 II",
+        "X100VI",
+        "GFX100S II Body",
+        "Xpro2",
+        "Xpro3",
+        "X-T4",
+        "X-T3",
+        "Others",
+      ],
+      Sony: [
+        "A9M2",
+        "A1",
+        "A9",
+        "A7RM4",
+        "A7RM5",
+        "A7IV",
+        "A7M3",
+        "A7M3K",
+        "A7RM3",
+        "A7C",
+        "A7SM3",
+        "A7SM2",
+        "A7S",
+        "A7RM2",
+        "A7M2K",
+        "A99M2",
+        "A6300M",
+        "A6300L",
+        "A6500",
+        "ZV E10",
+        "ZV-1",
+        "A6500M",
+        "A6600",
+        "A6400M",
+        "A6400L (VL KIT)",
+        "A6400L",
+        "A6400",
+        "A68K",
+        "A6000L",
+        "A6000Y",
+        "A6100",
+        "Others",
+      ],
+      Panasonic: [
+        "DC S5GW",
+        "DC S5KGW",
+        "Lumix S1",
+        "Lumix S1 (24-105)",
+        "Lumix S1R",
+        "Lumix S1R (24-105)",
+        "DC S1HGW",
+        "DC G9LGW-K",
+        "DC GH5LGA-K",
+        "DC-GH5GA",
+        "DC-GH6 L-Kit",
+        "DC-GH6",
+        "DC-GH5M2LGW",
+        "DC-GH5M2GW",
+        "DC-GH5SGW",
+        "DMC GH4GC",
+        "DMC GH4MGW",
+        "DMC-GH4AGC",
+        "DC-G95H",
+        "DC-G95M",
+        "DMC-FZ2500GA",
+        "DC-G100V",
+        "DC-G9GW-K",
+        "DMC-FZ1000GA",
+        "DMC-FZ10002GW",
+        "DMC-G7KGW-K",
+        "DMC-G100KGW-K",
+        "DMC-G85KGW-K",
+        "DMC-G85MGW-K",
+        "DMC-G85HGW-K",
+        "Others",
+      ],
+      Nikon: [
+        "D6",
+        "Z9",
+        "D850",
+        "Z5",
+        "Z6 II",
+        "Z6",
+        "Z7 II",
+        "Z8",
+        "Z7",
+        "D780",
+        "D750",
+        "D500",
+        "Z 50",
+        "Z 30",
+        "D7500",
+        "ZFC",
+        "D5600",
+        "D3500",
+        "Others",
+      ],
+      Canon: [
+        "1DXM3",
+        "1DXM2",
+        "5DM4",
+        "7DM2",
+        "6DM2",
+        "EOS R",
+        "EOS R3",
+        "EOS R6",
+        "EOS R6 II",
+        "EOS R5",
+        "EOS R7",
+        "EOS R8",
+        "EOS R5 with 512 GB Card",
+        "EOS RP",
+        "EOS RP (STM)",
+        "EOS RP (USM)",
+        "80D",
+        "77D",
+        "EOS R50",
+        "EOS R10",
+        "90D",
+        "M6 II",
+        "M6 II STM V Kit",
+        "M50",
+        "M50 II",
+        "800D",
+        "850D",
+        "200D",
+        "200D II",
+        "1300D",
+        "1500D",
+        "M200",
+        "3000D",
+        "Others",
+      ],
+      Red: [
+      "V-Raptop XL",
+      "V-Raptop Z Mount",
+      "V-Raptop RF",
+      "V-Raptop XE Z Mount",
+      "V-Raptop XE RF Mount",
+      "Komodo-X Z Mount",
+      "Komodo-X RF Mount",
+      "Komodo 6K",
+      "Others",
+      ],
+
+      Arri: [
+      "Alexa 35 Extreme",
+      "Alexa 35 Live",
+      "Alexa Mini LF",
+      "Others",
+      ],
+
+      Blackmagic: [
+      "URSA Cine",
+      "USRA Cine Immersive",
+      "PYXIS 6K",
+      "PYXIS 12K",
+      "USRA Mini Pro 4.6K",
+      "USRA Mini Pro 12K",
+      "USRA Mini Pro 12K OLPF",
+      "Others",
+      ],
+
+
+      Phone: ["Others"],
+      Others: ["Others"],
+    };
+
+    // Find the updateCameraModels function and replace it with:
+
+    function updateCameraModels() {
+      const brandSelect = document.getElementById("00NIS000003wcoe");
+      const modelSelect = document.getElementById("00NIS000003wctA");
+      const selectedBrand = brandSelect.value;
+
+      // Clear existing options
+      modelSelect.innerHTML = '<option value="">--None--</option>';
+
+      // Check if selected brand is Red, Arri, or Others
+      if (
+        selectedBrand === "Others"
+      ) {
+        const option = document.createElement("option");
+        option.value = "Others";
+        option.textContent = "Others";
+        modelSelect.appendChild(option);
+        modelSelect.value = "Others"; // Auto-select Others
+      } else if (selectedBrand && cameraModelsByBrand[selectedBrand]) {
+        // Add options for other brands as before
+        cameraModelsByBrand[selectedBrand].forEach((model) => {
+          const option = document.createElement("option");
+          option.value = model;
+          option.textContent = model;
+          modelSelect.appendChild(option);
+        });
+      }
+
+      // Trigger change event to update any dependent fields
+      modelSelect.dispatchEvent(new Event("change"));
+    }
+
+    // Function to toggle "Other" fields visibility
+    function toggleOtherField(selectId, otherId) {
+      const select = document.getElementById(selectId);
+      const otherField = document.getElementById(otherId);
+
+      function updateVisibility() {
+        if (select.value === "Others") {
+          otherField.style.display = "block";
+          otherField.required = true;
+        } else {
+          otherField.style.display = "none";
+          otherField.required = false;
+          otherField.value = ""; // Clear the other field when hidden
+        }
+      }
+
+      select.addEventListener("change", updateVisibility);
+      // Initial visibility check
+      updateVisibility();
+    }
+
+    // Initialize toggles and listeners
+    document.addEventListener("DOMContentLoaded", function () {
+      // Camera Brand and its Other field
+      toggleOtherField("00NIS000003wcoe", "00NIS000003wcrG");
+
+      // Camera Model and its Other field
+      toggleOtherField("00NIS000003wctA", "00NIS000005zQbD");
+
+      // Genre and its Other field
+      toggleOtherField("00NIS000003wcoh", "00NIS000003wcrH");
+
+      // Add change listener for Camera Brand to update Camera Model options
+      const brandSelect = document.getElementById("00NIS000003wcoe");
+      brandSelect.addEventListener("change", updateCameraModels);
+
+      // Initial update of camera models
+      updateCameraModels();
+    });
+
+    // State to Region mapping
+    const stateRegionMap = {
+      // East Region
+      "West Bengal": "East",
+      Bihar: "East",
+      Odisha: "East",
+      Jharkhand: "East",
+      Assam: "East",
+      Tripura: "East",
+      Meghalaya: "East",
+      Manipur: "East",
+      Nagaland: "East",
+      "Arunachal Pradesh": "East",
+      Mizoram: "East",
+      Sikkim: "East",
+
+      // North Region
+      Delhi: "North",
+      Haryana: "North",
+      Punjab: "North",
+      "Himachal Pradesh": "North",
+      "Uttar Pradesh": "North",
+      Uttarakhand: "North",
+      Chandigarh: "North",
+
+      // South Region
+      Karnataka: "South",
+      Kerala: "South",
+      "Tamil Nadu": "South",
+      "Andhra Pradesh": "South",
+      Telangana: "South",
+      Pondicherry: "South",
+
+      // West Region
+      Maharashtra: "West",
+      Gujarat: "West",
+      Rajasthan: "West",
+      "Madhya Pradesh": "West",
+      Goa: "West",
+      Chhattisgarh: "West",
+    };
+
+    // Function to update region based on state selection
+    function updateRegion(stateValue) {
+      const regionSelect = document.getElementById("00NIS000003wcom");
+      const region = stateRegionMap[stateValue] || "";
+      regionSelect.value = region;
+    }
+
+    // Add event listener to state dropdown
+    document
+      .getElementById("00NIS000003wctF")
+      .addEventListener("change", function () {
+        updateRegion(this.value);
+      });
+
+    // Mobile number validation
+    document.getElementById("mobile").addEventListener("input", function (e) {
+      let value = e.target.value;
+
+      // Remove any non-digit characters
+      value = value.replace(/\D/g, "");
+
+      // Limit to 10 digits
+      if (value.length > 10) {
+        value = value.slice(0, 10);
+      }
+
+      // Update the input value
+      e.target.value = value;
+
+      // Update validation state
+      if (value.length === 10) {
+        e.target.setCustomValidity("");
+      } else {
+        e.target.setCustomValidity("Please enter exactly 10 digits");
+      }
+    });
+  </script>
+</body>
